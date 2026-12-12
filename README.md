@@ -36,12 +36,12 @@ I build and run cloud infrastructure on AWS and GCP.
 <!-- REPOS:START -->
 | Project | About | Language | Updated |
 |---|---|---|---|
-| [**Lakshmanan1996**](https://github.com/Geist-LK-Tech/Lakshmanan1996) | - | - | 2026-12-09 |
-| [**glue-assist-AI**](https://github.com/Geist-LK-Tech/glue-assist-AI) | - | CSS | 2026-12-08 |
-| [**lakshmanan-portfolio**](https://github.com/Geist-LK-Tech/lakshmanan-portfolio) | - | HTML | 2026-12-04 |
-| [**chatbot-glue-assist**](https://github.com/Geist-LK-Tech/chatbot-glue-assist) | - | Python | 2026-10-30 |
-| [**msp-ai-automation**](https://github.com/Geist-LK-Tech/msp-ai-automation) | - | Python | 2026-10-30 |
-| [**FDE**](https://github.com/Geist-LK-Tech/FDE) | Learning FDE | Python | 2026-10-28 |
+| [**Geist-LK-Tech**](https://github.com/LK-Repo/Geist-LK-Tech) | - | Python | 2026-12-11 |
+| [**Lakshmanan1996**](https://github.com/LK-Repo/Lakshmanan1996) | - | - | 2026-12-09 |
+| [**glue-assist-AI**](https://github.com/LK-Repo/glue-assist-AI) | - | CSS | 2026-12-08 |
+| [**lakshmanan-portfolio**](https://github.com/LK-Repo/lakshmanan-portfolio) | - | HTML | 2026-12-04 |
+| [**chatbot-glue-assist**](https://github.com/LK-Repo/chatbot-glue-assist) | - | Python | 2026-10-30 |
+| [**msp-ai-automation**](https://github.com/LK-Repo/msp-ai-automation) | - | Python | 2026-10-30 |
 <!-- REPOS:END -->
 
 ## 📊 GitHub activity
